@@ -21,3 +21,4 @@ Branch: style/minimal-redesign (from main). Scope: styles/layout only; no conten
 ## Log
 - L1: "Ahora crea otra rama desde main en donde vamos a trabajar en nuevos estilos quisiera que me ayudes a hacer un update de los estilos de la página para lograr un aspecto más alineado a estándares de diseño web moderno y diseño de portafolios web, no quiero algo muy cargado prefiero algo minimalista. Podemos comenzar a trabajar en esta tarea creando una lista de todos con lo que necesitamos hacer ya que considero que esta tarea es un poco más compleja para obtener un buen resultado."
 - L2: Decisions (T0): "Monocromo + un acento sutil"; "Dark por defecto, con toggle"; "Solo texto, tipografía grande" (hero).
+- L3: "agregamos un poco más de color para acentuar títulos, podemos usar colores con degradados ... vamos probando y la parte de las skills me gustaría que estuviera en cards parecido a como estaba antes"

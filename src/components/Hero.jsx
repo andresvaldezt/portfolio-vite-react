@@ -35,7 +35,7 @@ const Hero = () => {
           className="mt-4 text-2xl text-fg-muted sm:text-3xl"
           {...motionProps(0.2)}
         >
-          Frontend <span className="text-accent">Developer</span>
+          Frontend <span className="text-gradient font-medium">Developer</span>
         </motion.p>
 
         <motion.p

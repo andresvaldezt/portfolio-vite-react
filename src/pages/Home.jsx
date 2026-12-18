@@ -12,7 +12,7 @@ export default function HomePage (){
     <div className="mx-auto max-w-5xl px-6">
         <Hero />
         <section id='about' className="scroll-mt-24 border-t border-line py-20">
-            <h2 className="mb-10 text-3xl font-semibold">About</h2>
+            <h2 className="mb-10 w-fit text-3xl font-semibold text-gradient">About</h2>
             <div className="grid gap-12 lg:grid-cols-[2fr_1fr]">
                 <div>
                     <p className='max-w-2xl text-fg-muted leading-relaxed'>
