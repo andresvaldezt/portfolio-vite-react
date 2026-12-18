@@ -27,6 +27,7 @@ export function Header(){
                         className='sm:hidden text-fg-muted hover:text-fg cursor-pointer'
                         onClick={() => setOpen(!open)}
                         aria-expanded={open}
+                        aria-controls="mobile-menu"
                         aria-label={open ? 'Close menu' : 'Open menu'}
                     >
                         {open ? <IconX stroke={1.5} /> : <IconMenu2 stroke={1.5} />}
@@ -34,15 +35,26 @@ export function Header(){
                 </div>
             </nav>
 
-            {open && (
-                <ul className='sm:hidden flex flex-col gap-4 border-t border-line px-6 py-4'>
-                    {navbarLinks.map((item) => (
-                        <li key={item.id}>
-                            <a onClick={() => setOpen(false)} className={linkStyles} href={item.url} {...(item.isExternal && { target: '_blank', rel: 'noopener noreferrer' })}>{item.title}</a>
-                        </li>
-                    ))}
-                </ul>
-            )}
+            {/* Mobile menu: animates height via grid rows (0fr -> 1fr); inert keeps closed links out of tab order */}
+            <div
+                id="mobile-menu"
+                inert={!open}
+                className={`sm:hidden grid transition-[grid-template-rows,opacity] duration-300 ease-out motion-reduce:transition-none ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
+            >
+                <div className='overflow-hidden'>
+                    <ul className='flex flex-col gap-4 border-t border-line px-6 py-4'>
+                        {navbarLinks.map((item, index) => (
+                            <li
+                                key={item.id}
+                                className={`transition-all duration-300 ease-out motion-reduce:transition-none ${open ? 'translate-y-0 opacity-100' : '-translate-y-2 opacity-0'}`}
+                                style={{ transitionDelay: open ? `${index * 50}ms` : '0ms' }}
+                            >
+                                <a onClick={() => setOpen(false)} className={linkStyles} href={item.url} {...(item.isExternal && { target: '_blank', rel: 'noopener noreferrer' })}>{item.title}</a>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
         </header>
     )
 }
