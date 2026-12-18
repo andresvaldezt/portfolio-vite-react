@@ -1,5 +1,5 @@
 import { IconCodeCircle2, IconMoonStars, IconMenu2, IconSun  } from '@tabler/icons-react';
-import { useTheme } from '../context/Themecontext';
+import { useTheme } from '../context/themeState.js';
 import { navbarLinks } from '../data/navbarLinks';
 import { useState } from 'react';
 
