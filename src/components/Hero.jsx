@@ -17,10 +17,13 @@ const Hero = () => {
     <section className="flex min-h-[calc(100svh-4rem)] items-center py-20">
       <div className="max-w-3xl">
         <motion.p
-          className="mb-6 inline-flex items-center gap-2 text-sm text-fg-muted"
+          className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-green-500/30 bg-green-500/10 px-4 py-1.5 text-sm font-medium text-green-300 light:text-green-800"
           {...motionProps(0)}
         >
-          <span className="h-2 w-2 rounded-full bg-green-500" aria-hidden="true" />
+          <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
+            <span className="absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75 motion-safe:animate-ping" />
+            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-500" />
+          </span>
           Available for work
         </motion.p>
 
