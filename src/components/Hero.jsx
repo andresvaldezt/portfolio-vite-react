@@ -50,7 +50,7 @@ const Hero = () => {
         <motion.div className="mt-10 flex flex-wrap items-center gap-3" {...motionProps(0.4)}>
           <a
             href="#about"
-            className="rounded-lg bg-fg px-5 py-2.5 text-sm font-medium text-bg hover:opacity-85 transition-opacity"
+            className="rounded-lg bg-gradient-accent px-5 py-2.5 text-sm font-medium text-(--on-accent) hover:opacity-90 transition-opacity"
           >
             About me
           </a>

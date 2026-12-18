@@ -7,7 +7,7 @@ export function JobCard({ job }) {
       </div>
       <div>
         <h3 className='text-lg font-medium'>
-          {job.position} <span className='text-fg-muted'>· {job.company}</span>
+          <span className='text-gradient'>{job.position}</span> <span className='text-fg-muted'>· {job.company}</span>
         </h3>
         <p className='mt-2 text-fg-muted'>{job.description}</p>
         <ul className='mt-4 flex list-disc flex-col gap-2 ps-5 text-fg-muted marker:text-fg-subtle'>

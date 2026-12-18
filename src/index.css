@@ -17,6 +17,7 @@
   --grad-from: #8b9cf7;
   --grad-via: #c084fc;
   --grad-to: #f0abfc;
+  --on-accent: #0b0b0c;
   color-scheme: dark;
 }
 
@@ -31,6 +32,7 @@
   --grad-from: #4f46e5;
   --grad-via: #9333ea;
   --grad-to: #db2777;
+  --on-accent: #ffffff;
   color-scheme: light;
 }
 
