@@ -1,23 +1,19 @@
-import { createContext, useContext, useState, useEffect } from 'react';
-
-// Crear el contexto
-const ThemeContext = createContext();
+import { useState, useEffect } from 'react';
+import { ThemeContext } from './themeState.js';
 
 // Proveedor del contexto
 export function ThemeProvider({ children }) {
-    const [theme, setTheme] = useState('dark');
+    // Cargar tema guardado al inicializar el estado
+    const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'dark');
 
-    // Cargar tema al montar
+    // Sincronizar la clase del documento con el tema
     useEffect(() => {
-        const storedTheme = localStorage.getItem('theme') || 'dark';
-        setTheme(storedTheme);
-        document.documentElement.classList.toggle('light', storedTheme === 'light');
-    }, []);
+        document.documentElement.classList.toggle('light', theme === 'light');
+    }, [theme]);
 
     const toggleTheme = () => {
         const newTheme = theme === 'dark' ? 'light' : 'dark';
         setTheme(newTheme);
-        document.documentElement.classList.toggle('light', newTheme === 'light');
         localStorage.setItem('theme', newTheme);
     };
 
@@ -26,13 +22,4 @@ export function ThemeProvider({ children }) {
             {children}
         </ThemeContext.Provider>
     );
-}
-
-// Hook personalizado para usar el tema
-export function useTheme() {
-    const context = useContext(ThemeContext);
-    if (!context) {
-        throw new Error('useTheme debe ser usado dentro de ThemeProvider');
-    }
-    return context;
 }
