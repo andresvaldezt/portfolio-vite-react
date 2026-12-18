@@ -2,40 +2,24 @@ import { IconBrandGithub, IconBrandLinkedin, IconMail } from '@tabler/icons-reac
 
 export function Footer(){
     const currentYear = new Date().getFullYear();
-    
+    const iconLink = "text-fg-muted hover:text-fg";
+
     return(
-        <footer className="text-center py-8 text-gray-400 light:text-gray-600 border-t border-gray-700 light:border-gray-200">
-            <div className="mb-6 flex justify-center gap-6">
-                <a 
-                    href="https://github.com/andresvaldezt" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="hover:text-white light:hover:text-black transition-colors"
-                >
-                    <IconBrandGithub stroke={2} />
-                </a>
-                <a 
-                    href="https://www.linkedin.com/in/andresvaldeztirado/" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="hover:text-white light:hover:text-black transition-colors"
-                >
-                    <IconBrandLinkedin stroke={2} />
-                </a>
-                <a 
-                    href="mailto:andres.valdez.t@gmail.com"
-                    className="hover:text-white light:hover:text-black transition-colors"
-                >
-                    <IconMail stroke={2} />
-                </a>
+        <footer className="border-t border-line">
+            <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-fg-subtle sm:flex-row">
+                <p>&copy; {currentYear} Andrés Valdez Tirado. Built with React, Tailwind & Vite.</p>
+                <div className="flex gap-5">
+                    <a href="https://github.com/andresvaldezt" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={iconLink}>
+                        <IconBrandGithub stroke={1.5} size={20} />
+                    </a>
+                    <a href="https://www.linkedin.com/in/andresvaldeztirado/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={iconLink}>
+                        <IconBrandLinkedin stroke={1.5} size={20} />
+                    </a>
+                    <a href="mailto:andres.valdez.t@gmail.com" aria-label="Email" className={iconLink}>
+                        <IconMail stroke={1.5} size={20} />
+                    </a>
+                </div>
             </div>
-            
-            <div className="mb-4">
-                <p className="text-sm mb-2">Designed & Built by Andrés Valdez</p>
-                <p className="text-xs">Made with React, Tailwind & Vite</p>
-            </div>
-            
-            <small>&copy; {currentYear} Andrés Valdez Tirado. All rights reserved.</small>
         </footer>
     )
 }
