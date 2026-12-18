@@ -44,7 +44,13 @@
   --color-fg-subtle: var(--fg-subtle);
   --color-line: var(--line);
   --color-accent: var(--accent);
+  --animate-breathe: breathe 3.5s ease-in-out infinite;
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.2; transform: scale(0.98); }
+  50% { opacity: 0.5; transform: scale(1.04); }
 }
 
 @utility text-gradient {
