@@ -10,8 +10,16 @@ export function Header(){
     return(
         <header className="sticky top-0 z-50 border-b border-line bg-bg/80 backdrop-blur">
             <nav aria-label="Main" className='mx-auto flex max-w-5xl items-center justify-between px-6 h-16'>
-                <a href="/" className='font-semibold tracking-tight text-fg'>
-                    Andrés Valdez
+                <a href="/" className='group flex items-center gap-2.5'>
+                    <span
+                        className='grid h-8 w-8 place-items-center rounded-lg bg-gradient-accent text-xs font-bold text-(--on-accent) transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-110 motion-reduce:transition-none'
+                        aria-hidden="true"
+                    >
+                        AV
+                    </span>
+                    <span className='text-gradient bg-[length:200%_auto] bg-left text-lg font-bold tracking-tight transition-[background-position] duration-500 group-hover:bg-right motion-reduce:transition-none'>
+                        Andrés Valdez
+                    </span>
                 </a>
 
                 <div className='flex items-center gap-6'>

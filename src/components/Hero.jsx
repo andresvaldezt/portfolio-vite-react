@@ -25,7 +25,7 @@ const Hero = () => {
           {/* Gradient border: 1px gradient shell around an opaque pill */}
           <p className="relative rounded-full bg-gradient-accent p-px">
             <span className="block rounded-full bg-bg">
-              <span className="flex items-center gap-2.5 rounded-full bg-green-500/10 px-4 py-1.5 text-sm font-medium text-green-300 light:text-green-800">
+              <span className="flex items-center gap-2.5 rounded-full bg-green-500/10 light:bg-transparent px-4 py-1.5 text-sm font-medium text-green-300 light:text-green-800">
                 <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
                   <span className="absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75 motion-safe:animate-ping" />
                   <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-500" />
