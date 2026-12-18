@@ -11,7 +11,7 @@ function App() {
 
   return (
     <ThemeProvider>
-      <main className='flex flex-col min-h-screen bg-gray-800 light:bg-amber-50'>
+      <main className='flex flex-col min-h-screen bg-bg text-fg'>
         <Header></Header>
         <div className='flex-1'>
           <Routes>

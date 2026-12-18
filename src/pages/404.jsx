@@ -1,12 +1,10 @@
 export default function NotFoundPage(){
     return(
-        <main>
-            <div className="flex flex-col gap-12 mx-auto px-4 py-6 sm:px-6 md:px-8 max-w-7xl">
-                <section className="error grow flex flex-col gap-6 rounded-md px-3 py-2 font-medium bg-gray-700">
-                    <h1 className="text-4xl">Error 404 - Page Not Found</h1>
-                    <p>Sorry, an error has occurred, the page you're looking for doesn't exist.</p>
-                </section>
-            </div>
-        </main>
+        <section className="mx-auto flex max-w-5xl flex-col gap-4 px-6 py-32">
+            <p className="text-sm text-fg-subtle">404</p>
+            <h1 className="text-4xl font-semibold sm:text-5xl">Page not found</h1>
+            <p className="text-fg-muted">Sorry, the page you're looking for doesn't exist.</p>
+            <a href="/" className="mt-4 w-fit text-sm text-accent hover:underline">Back to home</a>
+        </section>
     )
 }
